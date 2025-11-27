@@ -1,0 +1,14 @@
+/home/ashley/Documents/dotnet-projekty/tennis/bin/Debug/net9.0/tennis
+/home/ashley/Documents/dotnet-projekty/tennis/bin/Debug/net9.0/tennis.deps.json
+/home/ashley/Documents/dotnet-projekty/tennis/bin/Debug/net9.0/tennis.runtimeconfig.json
+/home/ashley/Documents/dotnet-projekty/tennis/bin/Debug/net9.0/tennis.dll
+/home/ashley/Documents/dotnet-projekty/tennis/bin/Debug/net9.0/tennis.pdb
+/home/ashley/Documents/dotnet-projekty/tennis/obj/Debug/net9.0/tennis.GeneratedMSBuildEditorConfig.editorconfig
+/home/ashley/Documents/dotnet-projekty/tennis/obj/Debug/net9.0/tennis.AssemblyInfoInputs.cache
+/home/ashley/Documents/dotnet-projekty/tennis/obj/Debug/net9.0/tennis.AssemblyInfo.cs
+/home/ashley/Documents/dotnet-projekty/tennis/obj/Debug/net9.0/tennis.csproj.CoreCompileInputs.cache
+/home/ashley/Documents/dotnet-projekty/tennis/obj/Debug/net9.0/tennis.dll
+/home/ashley/Documents/dotnet-projekty/tennis/obj/Debug/net9.0/refint/tennis.dll
+/home/ashley/Documents/dotnet-projekty/tennis/obj/Debug/net9.0/tennis.pdb
+/home/ashley/Documents/dotnet-projekty/tennis/obj/Debug/net9.0/tennis.genruntimeconfig.cache
+/home/ashley/Documents/dotnet-projekty/tennis/obj/Debug/net9.0/ref/tennis.dll
